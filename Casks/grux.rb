@@ -1,6 +1,6 @@
 cask "grux" do
-  version "3.3.1"
-  sha256 "fe553ce7adc565c17ff7c89a51730eebb39b36d0dcc31772d36f8932dec01ea3"
+  version "3.4.0"
+  sha256 "eb42dd8442bae5c9ced00ee7f59adb86184973613dc552433da06274df52483c"
 
   url "https://github.com/dotcomjack/grux/releases/download/v#{version}/Grux-#{version}-macOS-arm64.zip"
   name "Grux AI"
