@@ -1,6 +1,6 @@
 cask "nocturne" do
-  version "1.5.1"
-  sha256 "d67b49b6be89279ae7b880313e2819afa260fe2a06c1c9e0ef9e516eeb619de1"
+  version "1.5.2"
+  sha256 "b120e3b3f1b7a343f0a6b02b8c62deca701dc658f11abf8e36d86f71691f51ab"
 
   url "https://github.com/dotcomjack/nocturne/releases/download/v#{version}/Nocturne-#{version}.dmg"
   name "Nocturne"
