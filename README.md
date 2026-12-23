@@ -12,6 +12,18 @@ brew install --cask dotcomjack/tap/grux
 
 https://gruxai.com | Source: https://github.com/dotcomjack/grux (MIT)
 
+## PushArrange
+
+Push the pointer toward your monitor and your screens rearrange to match.
+
+```sh
+brew install --cask dotcomjack/tap/pusharrange
+```
+
+Free. macOS 14 or later, exactly two displays, an administrator account.
+
+https://dotcomjack.com/pusharrange
+
 ## claude-session-tint
 
 Know which of your parallel Claude Code sessions is waiting on you.
